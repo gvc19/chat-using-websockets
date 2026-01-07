@@ -189,7 +189,7 @@ function App() {
               </button>
             </div>
             <p className="mt-4 text-sm text-gray-600">
-              💡 Tip: Make sure the backend server is running on port 3001
+              💡 Tip: Make sure the backend server is running on port 3001.
             </p>
           </div>
         ) : (
