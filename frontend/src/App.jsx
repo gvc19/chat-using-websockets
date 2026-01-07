@@ -22,10 +22,22 @@ import VideoCall from './components/VideoCall.jsx';
 // ============================================================================
 // WEBSOCKET CONNECTION URL
 // ============================================================================
-// CHANGE THIS to your local IP address to test on multiple devices
-// Find your IP: ifconfig (Mac/Linux) or ipconfig (Windows)
-// Example: 'ws://192.168.1.100:3001'
-const WS_URL = 'ws://localhost:3001';
+// SETUP FOR MULTIPLE DEVICES:
+// 1. Choose ONE laptop to run the backend server (e.g., Laptop 1)
+// 2. On that laptop, find its IP: ifconfig (Mac/Linux) or ipconfig (Windows)
+// 3. Update WS_URL below to that IP address on BOTH laptops
+// 4. Run backend ONLY on the chosen laptop
+// 5. Run frontend on BOTH laptops
+//
+// Example: If Laptop 1's IP is 192.168.31.53, use:
+// const WS_URL = 'ws://192.168.31.53:3001';
+//
+// Current detected IPs on this machine:
+// - en0: 192.168.31.53 (likely primary WiFi)
+// - en7: 192.168.31.34
+//
+// ⚠️ IMPORTANT: Use the IP of the laptop running the backend!
+const WS_URL = 'ws://192.168.31.53:3001';
 
 function App() {
   // ========================================================================
